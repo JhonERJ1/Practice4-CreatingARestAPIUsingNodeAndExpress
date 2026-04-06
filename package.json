@@ -1,0 +1,30 @@
+{
+  "name": "practice4-creatingarestapiusingnodeandexpress",
+  "version": "1.0.0",
+  "description": "Rest API wuth Node",
+  "keywords": [
+    "node",
+    "js"
+  ],
+  "homepage": "https://github.com/JhonERJ1/Practice4-CreatingARestAPIUsingNodeAndExpress#readme",
+  "bugs": {
+    "url": "https://github.com/JhonERJ1/Practice4-CreatingARestAPIUsingNodeAndExpress/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JhonERJ1/Practice4-CreatingARestAPIUsingNodeAndExpress.git"
+  },
+  "license": "ISC",
+  "author": "JhonERJ",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

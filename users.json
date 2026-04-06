@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "fulano de tal",
+      "age": 25,
+      "email": "micorreo@gmail.com",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Jhonatan Mansueta",
+      "age": 32,
+      "email": "JhonatanM@gmail.com",
+      "isActive": false
+    },
+    {
+      "id": 4,
+      "name": "Miguel de servantes",
+      "age": 46,
+      "email": "MiguelS@gmail.com",
+      "isActive": false
+    }
+  ]
+}
